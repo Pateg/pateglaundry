@@ -1,0 +1,1 @@
+const e=require('express'),p=require('path');const a=e();a.use(e.static(p.join(__dirname,'public')));a.get('*',(r,s)=>s.sendFile(p.join(__dirname,'public','index.html')));a.listen(process.env.PORT||3009,()=>console.log('PategLaundry http://127.0.0.1:3009'))
